@@ -1,0 +1,5 @@
+We are seeking an entrepreneurial and creative Senior Research Scientist to lead cutting-edge projects from concept to product. In this role, you will collaborate with scientists, engineers, and designers across Microsoft Research, Microsoft product teams, and GitHub. You will have the opportunity to build and train state-of-the-art models, apply and advance techniques for leveraging LLMs in software engineering, including RAG and evaluation, and partner closely with developer product teams to run large scale experiments, evaluate results, and continuously improve AI solutions.
+- Strong academic work and professional experience in statistics, machine learning, including deep learning, NLP, econometrics.
+- Experience in building cloud-scale systems and experience working with open-source stacks for data processing and data science is desirable.
+- Experience with LLMs in natural language, AI for code or related fields
+- Experience in productizing AI and collaborating with multidisciplinary teams.
